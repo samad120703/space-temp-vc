@@ -1,0 +1,37 @@
+{
+  "name": "discord-temp-vc-bot",
+  "version": "2.0.0",
+  "description": "Advanced Discord bot for temporary voice channels with game detection",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "voice",
+    "gaming",
+    "temporary"
+  ],
+  "author": "Haturi",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "chalk": "^4.1.2",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1",
+    "moment": "^2.29.4",
+    "mongodb": "^6.19.0",
+    "mongoose": "^8.0.3",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
